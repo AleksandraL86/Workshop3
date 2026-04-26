@@ -1,0 +1,80 @@
+.transition-button {
+    background-color: lightblue;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.transition-button:hover {
+    background-color: lightcoral;
+}
+.content-box h3 {
+    animation: colorChange 2s infinite alternate;
+}
+
+@keyframes colorChange {
+    from {
+        color: black;
+    }
+    to {
+        color: lightcoral;
+    }
+}
+.animation-box {
+        width: 50px;
+        height: 50px;
+        background-color: rgb(172, 244, 172);
+        position: relative;
+        animation: move 3s infinite alternate;
+        border: 2px solid black;
+      }
+      
+      @keyframes move {
+        from {
+          left: 0;
+        }
+        to {
+          left: 100px;
+        }
+        }
+.pseudo-list li:nth-child(1) {
+    background-color: red;
+}
+
+.pseudo-list li:nth-child(2) {
+    background-color: orange;
+}
+
+.pseudo-list li:nth-child(3) {
+    background-color: beige;
+}
+
+.pseudo-list li:nth-child(4) {
+    background-color: yellow;
+}
+.pseudo-list li {
+    width: 250px; }
+    .filter-image {
+        filter: grayscale(100%);
+        transition: filter 0.3s ease;
+      }
+      
+      .filter-image:hover {
+        filter: grayscale(0%);
+      }
+      .quote {
+        position: relative;
+        padding-left: 30px;
+        font-style: italic;
+        font-size: 30px;
+      }
+      
+      .quote::before {
+        content: '“';
+        font-size: 30px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: rgb(254, 9, 9);
+      }
